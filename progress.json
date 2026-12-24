@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:19:30.121Z",
+  "generated_at": "2026-12-24T21:21:15.343Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -128,6 +128,19 @@
       "path": "intuition/invent-the-score-invent-the-score",
       "first_solved_at": "2026-12-24T21:19:28.730Z",
       "last_pushed_at": "2026-12-24T21:19:28.730Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:the-shadow": {
+      "kind": "intuition",
+      "id": "the-shadow",
+      "title": "The shadow",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/the-shadow",
+      "path": "intuition/the-shadow-the-shadow",
+      "first_solved_at": "2026-12-24T21:21:14.791Z",
+      "last_pushed_at": "2026-12-24T21:21:14.791Z",
       "language": "python",
       "lines": 8
     }
