@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:21:15.343Z",
+  "generated_at": "2026-12-24T21:29:12.576Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -143,6 +143,19 @@
       "last_pushed_at": "2026-12-24T21:21:14.791Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:move-together": {
+      "kind": "intuition",
+      "id": "move-together",
+      "title": "Do they move together?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/move-together",
+      "path": "intuition/move-together-do-they-move-together",
+      "first_solved_at": "2026-12-24T21:29:12.003Z",
+      "last_pushed_at": "2026-12-24T21:29:12.003Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
