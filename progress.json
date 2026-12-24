@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:35:42.173Z",
+  "generated_at": "2026-12-24T21:41:34.139Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -169,6 +169,19 @@
       "last_pushed_at": "2026-12-24T21:35:41.090Z",
       "language": "python",
       "lines": 18
+    },
+    "intuition:shared-interests": {
+      "kind": "intuition",
+      "id": "shared-interests",
+      "title": "Shared interests",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/shared-interests",
+      "path": "intuition/shared-interests-shared-interests",
+      "first_solved_at": "2026-12-24T21:41:33.429Z",
+      "last_pushed_at": "2026-12-24T21:41:33.429Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
