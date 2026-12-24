@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:03:35.467Z",
+  "generated_at": "2026-12-24T20:13:22.646Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -52,6 +52,19 @@
       "last_pushed_at": "2026-12-24T20:03:34.284Z",
       "language": "python",
       "lines": 14
+    },
+    "intuition:who-did-better": {
+      "kind": "intuition",
+      "id": "who-did-better",
+      "title": "Who did better?",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/who-did-better",
+      "path": "intuition/who-did-better-who-did-better",
+      "first_solved_at": "2026-12-24T20:13:21.304Z",
+      "last_pushed_at": "2026-12-24T20:13:21.304Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
