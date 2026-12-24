@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:00:37.585Z",
+  "generated_at": "2026-12-24T21:19:30.121Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -117,6 +117,19 @@
       "last_pushed_at": "2026-12-24T21:00:36.969Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:invent-the-score": {
+      "kind": "intuition",
+      "id": "invent-the-score",
+      "title": "Invent the score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/invent-the-score",
+      "path": "intuition/invent-the-score-invent-the-score",
+      "first_solved_at": "2026-12-24T21:19:28.730Z",
+      "last_pushed_at": "2026-12-24T21:19:28.730Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
