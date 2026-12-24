@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 0 problems · 0 labs · 0 math · 5 intuition
+**6** solved · 0 problems · 0 labs · 0 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -15,6 +15,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-24 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-23 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-24 | [solution](intuition/how-spread-out-how-spread-out) |
+| [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-24 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-23 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-24 | [solution](intuition/who-did-better-who-did-better) |
 
