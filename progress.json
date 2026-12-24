@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:09:59.002Z",
+  "generated_at": "2026-12-24T19:52:49.128Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-23T20:09:58.309Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-24T19:52:47.981Z",
+      "last_pushed_at": "2026-12-24T19:52:47.981Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
