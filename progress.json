@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:27:59.349Z",
+  "generated_at": "2026-12-24T20:41:10.209Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -78,6 +78,19 @@
       "last_pushed_at": "2026-12-24T20:27:58.773Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:odd-one-out": {
+      "kind": "intuition",
+      "id": "odd-one-out",
+      "title": "Odd one out",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/odd-one-out",
+      "path": "intuition/odd-one-out-odd-one-out",
+      "first_solved_at": "2026-12-24T20:41:09.591Z",
+      "last_pushed_at": "2026-12-24T20:41:09.591Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
