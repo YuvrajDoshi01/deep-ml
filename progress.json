@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:41:34.139Z",
+  "generated_at": "2026-12-24T23:31:57.502Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -182,6 +182,19 @@
       "last_pushed_at": "2026-12-24T21:41:33.429Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:how-many-typos": {
+      "kind": "intuition",
+      "id": "how-many-typos",
+      "title": "How many typos?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/how-many-typos",
+      "path": "intuition/how-many-typos-how-many-typos",
+      "first_solved_at": "2026-12-24T23:31:56.526Z",
+      "last_pushed_at": "2026-12-24T23:31:56.526Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
