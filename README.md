@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**24** solved · 3 problems · 0 labs · 2 math · 19 intuition
+**25** solved · 3 problems · 0 labs · 2 math · 20 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -42,6 +42,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-23 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-24 | [solution](intuition/shared-interests-shared-interests) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-24 | [solution](intuition/the-shadow-the-shadow) |
+| [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-26 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-24 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-24 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
 | [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-25 | [solution](intuition/which-words-matter-which-words-matter) |
