@@ -47,7 +47,7 @@ def bordered_inverse(A_inv, b, c):
     b = np.asarray(b, dtype=float).reshape(-1, 1)  # force (n, 1) column vector
     s = float((c - b.T @ A_inv @ b).item())
     if abs(s) < 1e-12:
-        raise ValueError("Singular matrix")
+        raise ValueError
     u = A_inv @ b 
 
     mat1 = A_inv + (1/s) *  (u @ u.T)
