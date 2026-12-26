@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**17** solved · 0 problems · 0 labs · 0 math · 17 intuition
+**18** solved · 0 problems · 0 labs · 1 math · 17 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://YuvrajDoshi01.github.io/deep-ml/) to replay this filling in over time.
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-26 | [solution](math/0010-matrix-multiplication) |
 
 ## Intuition
 
