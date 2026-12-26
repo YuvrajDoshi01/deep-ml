@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:37:38.774Z",
+  "generated_at": "2026-12-26T22:12:21.176Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -380,6 +380,19 @@
       "path": "math/0410-woodbury-sherman-morrison-and-the-matrix-determinant-lemma",
       "first_solved_at": "2026-12-26T05:37:38.165Z",
       "last_pushed_at": "2026-12-26T05:37:38.165Z"
+    },
+    "problem:1775": {
+      "kind": "problem",
+      "id": "1775",
+      "title": "Partitioned Inverse via Schur Complements",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1775",
+      "path": "problems/1775-partitioned-inverse-via-schur-complements",
+      "first_solved_at": "2026-12-26T22:12:20.569Z",
+      "last_pushed_at": "2026-12-26T22:12:20.569Z",
+      "language": "python",
+      "lines": 62
     }
   }
 }
