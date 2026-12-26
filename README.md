@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**23** solved · 3 problems · 0 labs · 2 math · 18 intuition
+**24** solved · 3 problems · 0 labs · 2 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -35,6 +35,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-26 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-24 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-24 | [solution](intuition/how-sure-how-sure-is-the-average) |
+| [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-26 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Invent the score](https://www.deep-ml.com/intuition/invent-the-score) | easy | 2026-12-24 | [solution](intuition/invent-the-score-invent-the-score) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-24 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-24 | [solution](intuition/odd-one-out-odd-one-out) |
