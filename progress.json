@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:42:29.193Z",
+  "generated_at": "2026-12-27T05:58:16.388Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -502,6 +502,19 @@
       "last_pushed_at": "2026-12-27T05:42:28.523Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:63": {
+      "kind": "problem",
+      "id": "63",
+      "title": "Implement the Conjugate Gradient Method for Solving Linear Systems",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/63",
+      "path": "problems/0063-implement-the-conjugate-gradient-method-for-solving-linear-systems",
+      "first_solved_at": "2026-12-27T05:58:15.821Z",
+      "last_pushed_at": "2026-12-27T05:58:15.821Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
