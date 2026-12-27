@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:09:04.120Z",
+  "generated_at": "2026-12-27T22:36:34.678Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -739,6 +739,19 @@
       "path": "math/0130-why-minibatches-gradient-variance-vs-batch-size",
       "first_solved_at": "2026-12-27T22:09:02.813Z",
       "last_pushed_at": "2026-12-27T22:09:02.813Z"
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-12-27T22:36:33.382Z",
+      "last_pushed_at": "2026-12-27T22:36:33.382Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
