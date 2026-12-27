@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:26:47.997Z",
+  "generated_at": "2026-12-27T05:28:28.305Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -476,6 +476,19 @@
       "path": "math/0007-vector-operations",
       "first_solved_at": "2026-12-27T02:26:47.450Z",
       "last_pushed_at": "2026-12-27T02:26:47.450Z"
+    },
+    "problem:334": {
+      "kind": "problem",
+      "id": "334",
+      "title": "Cholesky Decomposition",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/334",
+      "path": "problems/0334-cholesky-decomposition",
+      "first_solved_at": "2026-12-27T05:28:27.807Z",
+      "last_pushed_at": "2026-12-27T05:28:27.807Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
