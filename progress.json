@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:56:52.181Z",
+  "generated_at": "2026-12-31T22:01:58.153Z",
   "items": {
     "intuition:score-every-movie": {
       "kind": "intuition",
@@ -874,6 +874,19 @@
       "path": "math/0455-why-centering-decorrelates-the-intercept-and-the-slope",
       "first_solved_at": "2026-12-31T04:56:51.543Z",
       "last_pushed_at": "2026-12-31T04:56:51.543Z"
+    },
+    "problem:1821": {
+      "kind": "problem",
+      "id": "1821",
+      "title": "Automatic Relevance Determination by Evidence Maximization",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1821",
+      "path": "problems/1821-automatic-relevance-determination-by-evidence-maximization",
+      "first_solved_at": "2026-12-31T22:01:57.577Z",
+      "last_pushed_at": "2026-12-31T22:01:57.577Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
